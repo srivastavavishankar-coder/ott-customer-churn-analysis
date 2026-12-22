@@ -40,7 +40,3 @@ Before running aggregations and charts, the raw tables required several cleanup 
 * **Database:** `sqlite3` (relational storage and SQL querying)
 * **Visualization:** `matplotlib`, `seaborn` (churn distributions, cohort breakdowns, trend charts)
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/ott-churn-customer-intelligence.git
